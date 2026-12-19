@@ -1,0 +1,9 @@
+# 可选排除列表：每行一个域名后缀（排除该域名及其所有子域），# 开头为注释。
+# 默认留空，忠实转换上游 gfwlist.txt。
+# 如果你不想让某些 .cn 域名出现在代理规则集里，取消对应行的注释即可：
+#
+# bloomberg.cn
+# futu.cn
+# futubull.cn
+# longportapp.cn
+# schwab.com.cn
