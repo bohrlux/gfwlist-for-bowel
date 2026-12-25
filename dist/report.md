@@ -1,12 +1,12 @@
 # GFWList → Bowel 规则集转换报告
 
 - **来源**: `https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt`
-- **上游 Last Modified**: `Fri, 18 Dec 2026 13:58:24 +0000`
-- **上游 Checksum**: `/8bUZ3+GzToPsCPXQbbmgg`
-- **原始总行数**: 4588
-- **输出 `gfwlist.yaml`（`behavior: domain`）**: **4393** 条
+- **上游 Last Modified**: `Fri, 25 Dec 2026 15:06:39 +0000`
+- **上游 Checksum**: `RGiCFVFFSbxUI4R94Xv0fA`
+- **原始总行数**: 4589
+- **输出 `gfwlist.yaml`（`behavior: domain`）**: **4394** 条
 - **输出 `gfwlist-whitelist.yaml`（`behavior: domain`）**: **31** 条
-- **输出 `gfwlist-classical.yaml`（`behavior: classical`）**: **4402** 条（含 7 条 `DOMAIN-WILDCARD`、1 条 `IP-CIDR`、1 条 `DOMAIN-REGEX`）
+- **输出 `gfwlist-classical.yaml`（`behavior: classical`）**: **4403** 条（含 7 条 `DOMAIN-WILDCARD`、1 条 `IP-CIDR`、1 条 `DOMAIN-REGEX`）
 
 ## 处理明细
 
