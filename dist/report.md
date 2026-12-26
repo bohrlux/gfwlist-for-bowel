@@ -1,16 +1,16 @@
 # GFWList → Bowel 规则集转换报告
 
 - **来源**: `https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt`
-- **上游 Last Modified**: `Fri, 25 Dec 2026 15:06:39 +0000`
-- **上游 Checksum**: `RGiCFVFFSbxUI4R94Xv0fA`
-- **原始总行数**: 4589
-- **输出 `gfwlist.yaml`（`behavior: domain`）**: **4394** 条
+- **上游 Last Modified**: `Sat, 26 Dec 2026 16:28:09 +0000`
+- **上游 Checksum**: `toQJzxD9kPx+7hB/92ObQA`
+- **原始总行数**: 4630
+- **输出 `gfwlist.yaml`（`behavior: domain`）**: **4434** 条
 - **输出 `gfwlist-whitelist.yaml`（`behavior: domain`）**: **31** 条
-- **输出 `gfwlist-classical.yaml`（`behavior: classical`）**: **4403** 条（含 7 条 `DOMAIN-WILDCARD`、1 条 `IP-CIDR`、1 条 `DOMAIN-REGEX`）
+- **输出 `gfwlist-classical.yaml`（`behavior: classical`）**: **4443** 条（含 7 条 `DOMAIN-WILDCARD`、1 条 `IP-CIDR`、1 条 `DOMAIN-REGEX`）
 
 ## 处理明细
 
-- 重复域名去重: 4
+- 重复域名去重: 5
 - 冗余子域折叠: 19（`chenshan20042005.wordpress.com`, `chinaview.wordpress.com`, `cnbbnews.wordpress.com`, `freedominfonetweb.wordpress.com`, `hka8964.wordpress.com`, `hkanews.wordpress.com`, `hqsbnet.wordpress.com`, `hqsbonline.wordpress.com`, `ifreechina.wordpress.com`, `investigating.wordpress.com`, `jobnewera.wordpress.com`, `matthewdgreen.wordpress.com`, `minghuiyw.wordpress.com`, `quote.longbridge.global`, `sujiatun.wordpress.com`, `wo3ttt.wordpress.com`, `www.hustlercash.com`, `www.kindleren.com`, `xijie.wordpress.com`）
 - 转为 `+.domain` 的纯前缀通配符: 4
 - 转为 `+.domain` 的路径规则宿主: 0
